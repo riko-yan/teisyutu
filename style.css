@@ -1,0 +1,105 @@
+header {
+    text-align: center;
+    padding:20px;
+    background-color: #0288d1;
+    color: #fff;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+}
+
+
+
+/* 画面全体の基本設定 */
+body {
+  margin: 0; /* ブラウザのデフォルトの余白をリセット */
+  padding: 24px; /* 画面端に少し余白 */
+  background-color: #b3e5fc; 
+  font-family: sans-serif;
+}
+
+
+/*グラフとリストの設定*/
+/* =======================================================
+   ファイルの先頭に貼り付けてください（色の一括管理）
+   ======================================================= */
+:root {
+  --color-urata: #7bc676;    /* うらたぬき：緑 */
+  --color-shima: #9b59b6;    /* 志麻：紫 */
+  --color-sakata: #e74c3c;   /* となりの坂田。：赤 */
+  --color-senra: #f1c40f;    /* センラ：黄 */
+  --color-usss: #3498db;     /* 浦島坂田船：水色 */
+  --color-default: #bdc3c7;  /* その他：グレー */
+}
+
+/* （ここには元からある授業のCSSがそのまま入ります） */
+
+/* =======================================================
+   ファイルの一番最後に貼り付けてください（位置と大きさの調整）
+   ======================================================= */
+/* グラフの外枠 */
+#chart-container {
+  width: 100%;
+  max-width: 1000px; /* 画面が広すぎるときに横に広がりすぎるのを防ぐ */
+  margin: 20px auto; /* 左右中央に配置 */
+}
+
+/* ★ここでグラフの大きさを自由に変えられます！ */
+#chart {
+  width: 100%;       
+  height: 700px;     /* ここの数値を大きくすればグラフがダイナミックに広がります */
+  margin-bottom: 40px; 
+}
+
+/* 楽曲リストの重なり防止と見た目 */
+#output-list {
+  clear: both;
+  width: 90%;
+  max-width: 1000px;
+  margin: 0 auto 50px auto;
+  padding: 20px;
+  background-color: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+/* 楽曲タイトルのデザイン */
+#output-list h5 {
+  font-size: 1.4rem;
+  color: #333;
+  border-bottom: 2px solid var(--color-usss); /* CSS変数を使用 */
+  padding-bottom: 10px;
+  margin-bottom: 20px;
+}
+
+/* 曲ごとの枠 */
+.song-item {
+  background-color: #ffffff; 
+  border: 1px solid #e0e0e0;   
+  border-radius: 6px;        
+  padding: 12px 15px;        
+  margin-bottom: 8px;        
+  box-shadow: 0 2px 4px rgba(0,0,0,0.05); 
+  font-size: 0.95rem;
+  color: #444;
+  display: flex;
+  align-items: center;
+}
+
+/* 曲名の前に音楽の絵文字をつける */
+.song-item::before {
+  content: "🎵";             
+  margin-right: 10px;        
+  font-size: 1.1rem;
+}
+
+/* 曲名（太字） */
+.song-name {
+  font-weight: bold;
+  color: #2c3e50;
+  margin-right: 8px; 
+}
+
+/* 詳細（グレー） */
+.song-detail {
+  font-size: 0.85rem;
+  color: #7f8c8d;
+}
